@@ -41,7 +41,6 @@ requestAnimationFrame(tick)}
 tick();
 // form
 var f=d.getElementById('f');
-if(f)f.addEventListener('submit',function(e){e.preventDefault();var o=new FormData(f);d.getElementById('msg').textContent='Opening your email app to send the inquiry.';location.href='mailto:creative.piyush0@gmail.com?subject='+encodeURIComponent('Project inquiry - '+o.get('b'))+'&body='+encodeURIComponent('Name: '+o.get('n')+'\nEmail: '+o.get('e')+'\nBrand: '+o.get('b')+'\nNeed: '+o.get('s')+'\nAudience: '+o.get('a'))});
 // footer wordmark: fill full width, no overlap
 var big=d.querySelector('footer .big');
 if(big){var sp=d.createElement('span');sp.style.cssText='display:inline-block;white-space:nowrap';sp.textContent=big.textContent;big.textContent='';big.appendChild(sp);
