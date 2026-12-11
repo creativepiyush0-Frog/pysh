@@ -110,46 +110,39 @@ footer .big{display:block;width:100%;line-height:1;margin-top:56px;padding-botto
     height: 190px;
   }
 }
+footer .instagram-link,
 footer .whatsapp-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  width: fit-content;
-  margin-top: 8px;
-  text-decoration: none;
-  font-size: 17px;
-  font-weight: 600;
-  transition: color 0.3s ease, transform 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: fit-content;
+    margin: 0 0 8px 0;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 600;
+    transition: color 0.3s ease, transform 0.3s ease;
 }
 
+
+footer .instagram-link svg,
 footer .whatsapp-link svg {
-  width: 23px;
-  height: 23px;
-  flex-shrink: 0;
-  color: #25D366;
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
+}
+
+
+footer .instagram-link:hover {
+    color: #CB7952;
+    transform: translateX(4px);
+}
+
+
+footer .whatsapp-link svg {
+    color: #25D366;
 }
 
 footer .whatsapp-link:hover {
-  color: #25D366;
-  transform: translateX(4px);
-}
-footer .instagram-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  width: fit-content;
-  text-decoration: none;
-  margin-bottom: 6px;
-  transition: color 0.3s ease, transform 0.3s ease;
-}
-
-footer .instagram-link svg {
-  width: 22px;
-  height: 22px;
-  flex-shrink: 0;
-}
-
-footer .instagram-link:hover {
-  color: #CB7952;
-  transform: translateX(4px);
+    color: #25D366;
+    transform: translateX(4px);
 }
