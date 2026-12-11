@@ -110,3 +110,26 @@ footer .big{display:block;width:100%;line-height:1;margin-top:56px;padding-botto
     height: 190px;
   }
 }
+footer .whatsapp-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  width: fit-content;
+  margin-top: 8px;
+  text-decoration: none;
+  font-size: 17px;
+  font-weight: 600;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+footer .whatsapp-link svg {
+  width: 23px;
+  height: 23px;
+  flex-shrink: 0;
+  color: #25D366;
+}
+
+footer .whatsapp-link:hover {
+  color: #25D366;
+  transform: translateX(4px);
+}
