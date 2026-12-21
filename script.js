@@ -22,13 +22,13 @@ var mq=d.querySelector('.marq div'),mx=0,last=scrollY,vel=0;
 var cur,cx=-100,cy=-100,tx=-100,ty=-100,sc=.17,ts=.17;
 if(fine){H.classList.add('hc');cur=d.createElement('div');cur.className='cur';b.appendChild(cur);
 addEventListener('pointermove',function(e){tx=e.clientX;ty=e.clientY});
-$$('a,button,.way,.card,.box,.art,input,select,.lead,.mission,.side,.stats div,.eyebrow').forEach(function(el){
+$$('a,button,.way,.card,.box,.art,.prod,input,select,.lead,.mission,.side,.stats div,.eyebrow').forEach(function(el){
 el.addEventListener('pointerenter',function(){ts=el.matches('input,select')?.12:(el.matches('a,button')?.75:1.5);cur.textContent=el.classList.contains('way')?'Explore':el.classList.contains('art')?'View':''});
 el.addEventListener('pointerleave',function(){ts=.17;cur.textContent=''})})}
 // magnetic
 if(fine&&!red)$$('.btn,nav a,.logo').forEach(function(el){el.addEventListener('pointermove',function(e){var r=el.getBoundingClientRect();el.style.transform='translate('+(e.clientX-r.left-r.width/2)*.28+'px,'+(e.clientY-r.top-r.height/2)*.4+'px)'});el.addEventListener('pointerleave',function(){el.style.transform=''})});
 // tilt + glow follow
-if(fine&&!red)$$('.way,.card,.box,.art,.side').forEach(function(el){el.classList.add('tilt');el.addEventListener('pointermove',function(e){var r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform='perspective(800px) rotateY('+x*10+'deg) rotateX('+-y*10+'deg) translateY(-6px)';el.style.setProperty('--mx',x*50+'px');el.style.setProperty('--my',y*50+'px')});el.addEventListener('pointerleave',function(){el.style.transform='';el.style.setProperty('--mx','0px');el.style.setProperty('--my','0px')})});
+if(fine&&!red)$$('.way,.card,.box,.art,.side,.prod').forEach(function(el){el.classList.add('tilt');el.addEventListener('pointermove',function(e){var r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform='perspective(800px) rotateY('+x*10+'deg) rotateX('+-y*10+'deg) translateY(-6px)';el.style.setProperty('--mx',x*50+'px');el.style.setProperty('--my',y*50+'px')});el.addEventListener('pointerleave',function(){el.style.transform='';el.style.setProperty('--mx','0px');el.style.setProperty('--my','0px')})});
 // loop
 function tick(){
 var y=scrollY,max=H.scrollHeight-innerHeight||1;pg.style.transform='scaleX('+y/max+')';
