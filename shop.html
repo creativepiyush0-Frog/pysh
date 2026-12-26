@@ -1,53 +1,387 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Shop | PYSH STUDIO</title><link rel="icon" type="image/png" sizes="32x32"
-href="/images/favicon.png?v=3">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,800&family=Instrument+Serif:ital@1&display=swap"><link rel="stylesheet" href="style.css"><script type="text/javascript" src="https://payhip.com/payhip.js"></script></head><body>
-<header><div class="bar"><a class="logo" href="index.html">PYSH STUDIO</a><nav><a href="index.html">Home</a><a href="packages.html">Packages</a><a href="past-work.html">Past work</a><a href="shop.html" class="on">Shop</a><a href="start-project.html" class="cta">Start a project</a></nav></div></header>
-<section><div class="head"><span class="eyebrow">Shop</span><h2>Digital products</h2><p class="lead">Premium mockups and design assets made by PYSH STUDIO. Buy once, download instantly.</p></div>
-<div class="grid g3"><div class="box rv"><h3 style="font-size:1.3rem">Instant download</h3><p>Get your files right after checkout.</p></div><div class="box rv"><h3 style="font-size:1.3rem">Secure checkout</h3><p>Payments are handled safely by Payhip.</p></div><div class="box rv"><h3 style="font-size:1.3rem">Editable files</h3><p>Built to customise with your own branding.</p></div></div></section>
-<section class="alt" id="products"><div class="head"><h2>All products</h2><p class="lead">1 product live. New digital products are added regularly.</p></div>
-<div class="grid g3">
-<article class="prod rv"><div class="pimg"><span>Mockup preview</span><img src="images/product-cooking-oil-mockup.jpg" alt="Cooking Oil Bottle Mockup" loading="lazy" onerror="this.remove()"></div>
-<div class="pbody"><div><span class="tag">Mockup</span> <span class="tag">PSD</span> <span class="tag">Smart Object</span></div><h3>Cooking Oil Bottle Mockup</h3><p>Editable Photoshop PSD with Smart Object. Drop in your label and present your packaging design.</p>
-<div class="btns" style="margin-top:auto"><a href="https://payhip.com/b/GqWbz" class="payhip-buy-button" data-theme="none" data-product="GqWbz">Buy Now</a><a class="btn ghost" href="https://payhip.com/b/GqWbz" target="_blank" rel="noopener">View details</a></div></div></article>
-<article class="prod rv"><div class="pimg"><span>Mockup preview</span><img src="images/Orvene_Product_Brand.png" alt="ORVENE Brand Kit" loading="lazy" onerror="this.remove()"></div>
-<div class="pbody"><div><span class="tag">Mockup</span> <span class="tag">PSD</span> <span class="tag">Smart Object</span></div><h3>ORVENE Brand Kit</h3><p>A comprehensive, editable brand kit featuring logo design, brand guidelines, packaging, product mockups, and marketing assets. Everything you need to build a consistent and professional brand identity.</p>
-<div class="btns" style="margin-top:auto"><a href="https://payhip.com/b/ZKfT2" class="payhip-buy-button" data-theme="none" data-product="ZKfT2">Buy Now</a><a class="btn ghost" href="https://payhip.com/b/ZKfT2" target="_blank" rel="noopener">View details</a></div></div></article>
-<section><div class="head"><h2>How it works</h2></div><div class="grid g3">
-<div class="box rv"><span class="tag">Step 1</span><h3 style="font-size:1.5rem;margin-top:12px">Choose</h3><p>Pick the product you like from the shop.</p></div>
-<div class="box rv"><span class="tag">Step 2</span><h3 style="font-size:1.5rem;margin-top:12px">Checkout</h3><p>Pay securely in the Payhip checkout window.</p></div>
-<div class="box rv"><span class="tag">Step 3</span><h3 style="font-size:1.5rem;margin-top:12px">Download</h3><p>Get your files instantly and start designing.</p></div></div></section>
-<section class="alt"><div class="head"><h2>Questions</h2></div><div class="faq">
-<details class="box rv"><summary>How do I receive my files?</summary><p>After checkout, Payhip shows your download link and also sends it to your email.</p></details>
-<details class="box rv"><summary>Which software do I need?</summary><p>Mockups are Photoshop PSD files with Smart Objects. Check each product page for full details.</p></details>
-<details class="box rv"><summary>Can I get something custom made?</summary><p>Yes. Send a request from the Start a project page and we will get back to you.</p></details></div></section>
-<section class="cband"><div class="box rv"><h2>Need something custom?</h2><div class="btns"><a class="btn" href="start-project.html">Start a project</a><a class="btn ghost" href="packages.html">View packages</a></div></div></section>
-<footer><div class="row"><div><h2>Be our next project?</h2><a href="mailto:creative.piyush0@gmail.com">creative.piyush0@gmail.com</a>
-<a href="https://www.instagram.com/pysh.studio/"
-   class="instagram-link"
-   target="_blank"
-   rel="noopener noreferrer">
 
-  <svg viewBox="0 0 24 24" aria-hidden="true">
-    <rect x="3" y="3" width="18" height="18" rx="5"
-          fill="none" stroke="currentColor" stroke-width="1.8"/>
-    <circle cx="12" cy="12" r="4"
-            fill="none" stroke="currentColor" stroke-width="1.8"/>
-    <circle cx="17.5" cy="6.8" r="1.1" fill="currentColor"/>
-  </svg>
+<!DOCTYPE html>
+<html lang="en">
 
-  <span>@pysh.studio</span>
-</a>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
 
-<a href="https://wa.me/919416409790"
-   class="whatsapp-link"
-   target="_blank"
-   rel="noopener noreferrer">
+    <title>Shop | PYSH STUDIO</title>
 
-  <svg viewBox="0 0 24 24" aria-hidden="true">
-    <path fill="currentColor" d="M12 2a10 10 0 0 0-8.5 15l-1.3 4.8 4.9-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.7.9-.3.2-.5.1a6.5 6.5 0 0 1-1.9-1.2 7 7 0 0 1-1.3-1.6c-.1-.2 0-.3.1-.4l.4-.4c.1-.1.2-.2.2-.4s0-.3 0-.4l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3s-.8.8-.8 1.9.8 2.2.9 2.4a9 9 0 0 0 3.5 3.3c.5.2.8.4 1.1.4.5.2 1 .2 1.4.1.4-.1 1.4-.6 1.6-1.2s.2-1.1.2-1.2-.1-.2-.3-.3z"/>
-  </svg>
+    <link rel="icon" type="image/png" sizes="32x32"
+        href="/images/favicon.png?v=3">
 
-  <span>+91 9416409790</span>
-</a>
-</div><p class="tl">AUTHENTIC. ENGAGING.<br>RESULTS-DRIVEN PARTNERSHIPS.</p></div><div class="big">PYSH STUDIO</div></footer>
-<script src="script.js"></script></body></html>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,800&family=Instrument+Serif:ital@1&display=swap">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Payhip Script: Add only once -->
+    <script type="text/javascript"
+        src="https://payhip.com/payhip.js"></script>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="bar">
+
+            <a class="logo" href="index.html">PYSH STUDIO</a>
+
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="packages.html">Packages</a>
+                <a href="past-work.html">Past work</a>
+                <a href="shop.html" class="on">Shop</a>
+                <a href="start-project.html" class="cta">Start a project</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- SHOP INTRODUCTION -->
+    <section>
+
+        <div class="head">
+
+            <span class="eyebrow">Shop</span>
+
+            <h2>Digital products</h2>
+
+            <p class="lead">
+                Premium mockups and design assets made by PYSH STUDIO.
+                Buy once, download instantly.
+            </p>
+
+        </div>
+
+        <div class="grid g3">
+
+            <div class="box rv">
+                <h3 style="font-size:1.3rem">Instant download</h3>
+                <p>Get your files right after checkout.</p>
+            </div>
+
+            <div class="box rv">
+                <h3 style="font-size:1.3rem">Secure checkout</h3>
+                <p>Payments are handled safely by Payhip.</p>
+            </div>
+
+            <div class="box rv">
+                <h3 style="font-size:1.3rem">Editable files</h3>
+                <p>Built to customise with your own branding.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ALL PRODUCTS -->
+    <section class="alt" id="products">
+
+        <div class="head">
+
+            <h2>All products</h2>
+
+            <p class="lead">
+                2 products live. New digital products are added regularly.
+            </p>
+
+        </div>
+
+
+        <div class="grid g3">
+
+            <!-- PRODUCT 01: COOKING OIL MOCKUP -->
+            <article class="prod rv">
+
+                <div class="pimg">
+
+                    <span>Mockup preview</span>
+
+                    <img
+                        src="images/product-cooking-oil-mockup.jpg"
+                        alt="Cooking Oil Bottle Mockup"
+                        loading="lazy"
+                        onerror="this.remove()">
+
+                </div>
+
+
+                <div class="pbody">
+
+                    <div>
+                        <span class="tag">Mockup</span>
+                        <span class="tag">PSD</span>
+                        <span class="tag">Smart Object</span>
+                    </div>
+
+                    <h3>Cooking Oil Bottle Mockup</h3>
+
+                    <p>
+                        Editable Photoshop PSD with Smart Object.
+                        Drop in your label and present your packaging design.
+                    </p>
+
+
+                    <div class="btns" style="margin-top:auto">
+
+                        <a
+                            href="https://payhip.com/b/GqWbz"
+                            class="payhip-buy-button"
+                            data-theme="none"
+                            data-product="GqWbz">
+                            Buy Now
+                        </a>
+
+                        <a
+                            class="btn ghost"
+                            href="https://payhip.com/b/GqWbz"
+                            target="_blank"
+                            rel="noopener">
+                            View details
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- PRODUCT 02: ORVENE BRAND KIT -->
+            <article class="prod rv">
+
+                <div class="pimg">
+
+                    <span>Brand kit preview</span>
+
+                    <img
+                        src="images/Orvene_Product_Brand.png"
+                        alt="ORVENE Product Brand Launch Kit"
+                        loading="lazy"
+                        onerror="this.remove()">
+
+                </div>
+
+
+                <div class="pbody">
+
+                    <div>
+                        <span class="tag">Brand Kit</span>
+                        <span class="tag">PSD</span>
+                        <span class="tag">Templates</span>
+                    </div>
+
+                    <h3>ORVENE — The Ultimate Product Brand Launch Kit</h3>
+
+                    <p>
+                        A complete product branding and marketing toolkit
+                        featuring editable Photoshop templates, product
+                        mockups, social media designs, e-commerce infographics,
+                        advertisement designs and motion graphics.
+                    </p>
+
+
+                    <div class="btns" style="margin-top:auto">
+
+                        <a
+                            href="https://payhip.com/b/ZKfT2"
+                            class="payhip-buy-button"
+                            data-theme="none"
+                            data-product="ZKfT2">
+                            Buy Now
+                        </a>
+
+                        <a
+                            class="btn ghost"
+                            href="https://payhip.com/b/ZKfT2"
+                            target="_blank"
+                            rel="noopener">
+                            View details
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- HOW IT WORKS -->
+    <section>
+
+        <div class="head">
+            <h2>How it works</h2>
+        </div>
+
+        <div class="grid g3">
+
+            <div class="box rv">
+                <span class="tag">Step 1</span>
+                <h3 style="font-size:1.5rem;margin-top:12px">Choose</h3>
+                <p>Pick the product you like from the shop.</p>
+            </div>
+
+            <div class="box rv">
+                <span class="tag">Step 2</span>
+                <h3 style="font-size:1.5rem;margin-top:12px">Checkout</h3>
+                <p>Pay securely in the Payhip checkout window.</p>
+            </div>
+
+            <div class="box rv">
+                <span class="tag">Step 3</span>
+                <h3 style="font-size:1.5rem;margin-top:12px">Download</h3>
+                <p>Get your files instantly and start designing.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FAQ -->
+    <section class="alt">
+
+        <div class="head">
+            <h2>Questions</h2>
+        </div>
+
+        <div class="faq">
+
+            <details class="box rv">
+                <summary>How do I receive my files?</summary>
+                <p>
+                    After checkout, Payhip shows your download link
+                    and also sends it to your email.
+                </p>
+            </details>
+
+            <details class="box rv">
+                <summary>Which software do I need?</summary>
+                <p>
+                    Mockups and templates are supplied in the formats
+                    specified on each product page. Check each product
+                    page for full software requirements.
+                </p>
+            </details>
+
+            <details class="box rv">
+                <summary>Can I get something custom made?</summary>
+                <p>
+                    Yes. Send a request from the Start a project page
+                    and we will get back to you.
+                </p>
+            </details>
+
+        </div>
+
+    </section>
+
+
+    <!-- CUSTOM PROJECT CTA -->
+    <section class="cband">
+
+        <div class="box rv">
+
+            <h2>Need something custom?</h2>
+
+            <div class="btns">
+                <a class="btn" href="start-project.html">Start a project</a>
+                <a class="btn ghost" href="packages.html">View packages</a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="row">
+
+            <div>
+
+                <h2>Be our next project?</h2>
+
+                <a href="mailto:creative.piyush0@gmail.com">
+                    creative.piyush0@gmail.com
+                </a>
+
+
+                <!-- INSTAGRAM -->
+                <a
+                    href="https://www.instagram.com/pysh.studio/"
+                    class="instagram-link"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+
+                        <rect x="3" y="3" width="18" height="18" rx="5"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.8"/>
+
+                        <circle cx="12" cy="12" r="4"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.8"/>
+
+                        <circle cx="17.5" cy="6.8" r="1.1"
+                            fill="currentColor"/>
+
+                    </svg>
+
+                    <span>@pysh.studio</span>
+
+                </a>
+
+
+                <!-- WHATSAPP -->
+                <a
+                    href="https://wa.me/919416409790"
+                    class="whatsapp-link"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+
+                        <path fill="currentColor"
+                            d="M12 2a10 10 0 0 0-8.5 15l-1.3 4.8 4.9-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.7.9-.3.2-.5.1a6.5 6.5 0 0 1-1.9-1.2 7 7 0 0 1-1.3-1.6c-.1-.2 0-.3.1-.4l.4-.4c.1-.1.2-.2.2-.4s0-.3 0-.4l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3s-.8.8-.8 1.9.8 2.2.9 2.4a9 9 0 0 0 3.5 3.3c.5.2.8.4 1.1.4.5.2 1 .2 1.4.1.4-.1 1.4-.6 1.6-1.2s.2-1.1.2-1.2-.1-.2-.3-.3z"/>
+
+                    </svg>
+
+                    <span>+91 9416409790</span>
+
+                </a>
+
+            </div>
+
+
+            <p class="tl">
+                AUTHENTIC. ENGAGING.<br>
+                RESULTS-DRIVEN PARTNERSHIPS.
+            </p>
+
+        </div>
+
+        <div class="big">PYSH STUDIO</div>
+
+    </footer>
+
+
+    <!-- MAIN JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
