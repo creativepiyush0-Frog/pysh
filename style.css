@@ -172,3 +172,20 @@ footer .whatsapp-link:hover {
 .prod.soon .pimg{aspect-ratio:4/3}
 /* Hero image: crop theek karo */
 .himg{aspect-ratio:16/10;object-fit:cover;object-position:center 40%}
+
+/* ACCESSIBILITY FIX: improve contrast for the two flagged primary buttons */
+nav a.cta {
+    color: #1F1F1F;
+}
+
+nav a.cta:hover {
+    color: #000000;
+}
+
+.btn:not(.ghost) {
+    color: #1F1F1F;
+}
+
+.btn:not(.ghost):hover {
+    color: #8F4C2A;
+}
