@@ -9,7 +9,7 @@ if(first&&!red){try{sessionStorage.setItem('pl',1)}catch(e){}var n=0,t=setInterv
 addEventListener('pageshow',function(e){if(e.persisted)reveal()});
 $$('a[href$=".html"]').forEach(function(a){a.addEventListener('click',function(e){if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();w.style.transition='none';w.classList.remove('up');w.style.transform='translateY(100%)';w.offsetHeight;w.style.transition='';w.style.transform='translateY(0)';setTimeout(function(){location.href=a.href},650)})});
 // hero letters
-var h=d.querySelector('h1');if(h){var i=0;h.innerHTML=h.innerHTML.split(/<br\s*\/?>/i).map(function(l){return '<span class="ln">'+l.trim().split('').map(function(c){return '<span class="ch" style="--i:'+(i++)+'">'+c+'</span>'}).join('')+'</span>'}).join('')}
+var h=d.querySelector('.hero h1');if(h){var i=0;h.innerHTML=h.innerHTML.split(/<br\s*\/?>/i).map(function(l){return '<span class="ln">'+l.trim().split('').map(function(c){return '<span class="ch" style="--i:'+(i++)+'">'+c+'</span>'}).join('')+'</span>'}).join('')}
 // mission words
 var m=d.querySelector('.mission'),wd=[];if(m){m.innerHTML=m.textContent.split(' ').map(function(x){return '<span class="wd">'+x+'</span>'}).join(' ');wd=$$('.mission .wd')}
 // scroll reveal
