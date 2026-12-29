@@ -2159,6 +2159,14 @@ html.hc * {
     * {
         animation: none !important;
         transition: none !important;
+       /* PACKAGES PAGE — MAIN HEADING */
+
+.head .packages-page-title {
+    font-size: clamp(2.2rem, 5vw, 3.8rem);
+    line-height: 1.08;
+    margin: 0 0 20px;
+    letter-spacing: 0;
+}
     }
 
     .rv {
