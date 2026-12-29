@@ -244,3 +244,160 @@ nav a.cta:hover {
         gap: 14px;
     }
 }
+/* =====================================
+   PYSH STUDIO — ABOUT ME SECTION
+===================================== */
+
+.pysh-about {
+    width: 100%;
+    max-width: 1100px;
+
+    margin: 40px auto;
+    padding: 60px 45px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 55px;
+
+    box-sizing: border-box;
+}
+
+
+/* PROFILE IMAGE */
+
+.pysh-about-image {
+    width: 220px;
+    height: 220px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+    overflow: hidden;
+
+    background: #E8E5DE;
+    border: 1px solid rgba(40, 40, 40, .12);
+}
+
+.pysh-about-image img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center 25%;
+}
+
+
+/* ABOUT CONTENT */
+
+.pysh-about-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.pysh-about-content h2 {
+    color: #282828;
+
+    font-size: clamp(25px, 3vw, 32px);
+    font-weight: 800;
+
+    line-height: 1.2;
+
+    margin-bottom: 22px;
+}
+
+
+/* DIVIDER */
+
+.pysh-about-divider {
+    width: 100%;
+    height: 1px;
+
+    background: rgba(40, 40, 40, .20);
+
+    margin-bottom: 22px;
+}
+
+
+/* DESCRIPTION */
+
+.pysh-about-content p {
+    color: #44403B;
+
+    font-size: 16px;
+    line-height: 1.85;
+
+    margin-bottom: 12px;
+}
+
+.pysh-about-content .pysh-about-name {
+    color: #282828;
+
+    font-size: 17px;
+    font-weight: 800;
+
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+
+/* STUDIO LINK */
+
+.pysh-about-link {
+    color: #282828;
+
+    font-weight: 800;
+
+    text-decoration: underline;
+    text-decoration-color: #CB7952;
+    text-underline-offset: 4px;
+
+    transition: color .25s ease;
+}
+
+.pysh-about-link:hover {
+    color: #CB7952;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 650px) {
+
+    .pysh-about {
+        flex-direction: column;
+
+        text-align: center;
+
+        gap: 28px;
+
+        padding: 45px 22px;
+        margin: 25px auto;
+    }
+
+    .pysh-about-image {
+        width: 165px;
+        height: 165px;
+    }
+
+    .pysh-about-content {
+        width: 100%;
+    }
+
+    .pysh-about-content h2 {
+        font-size: 26px;
+        margin-bottom: 18px;
+    }
+
+    .pysh-about-content p {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .pysh-about-content .pysh-about-name {
+        font-size: 16px;
+    }
+
+}
