@@ -1,0 +1,8 @@
+{
+  "name": "pysh",
+  "compatibility_date": "2026-12-29",
+  "assets": {
+    "directory": ".",
+    "not_found_handling": "404-page"
+  }
+}
