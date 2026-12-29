@@ -1652,3 +1652,100 @@ nav a.cta:hover {
     }
 
 }
+/* =====================================
+   PYSH FAQ — PREMIUM BOXED ACCORDION
+===================================== */
+
+.pysh-faq-list {
+    border: none;
+    display: grid;
+    gap: 12px;
+}
+
+/* Individual FAQ Box */
+
+.pysh-faq-item {
+    background: #F8F6F0;
+    border: 1px solid rgba(40, 40, 40, .17);
+    border-radius: 12px;
+    overflow: hidden;
+    margin: 0;
+
+    transition: background .25s ease,
+                border-color .25s ease;
+}
+
+/* Question */
+
+.pysh-faq-item summary {
+    padding: 21px 23px;
+    gap: 16px;
+}
+
+/* Hover Effect */
+
+.pysh-faq-item:hover {
+    border-color: rgba(138, 75, 47, .55);
+}
+
+/* Open Box */
+
+.pysh-faq-item[open] {
+    background: #ECE8DF;
+    border-color: rgba(138, 75, 47, .45);
+}
+
+.pysh-faq-item[open] summary {
+    padding-bottom: 17px;
+}
+
+/* Question Text */
+
+.pysh-faq-question {
+    font-size: 15px;
+}
+
+/* Answer */
+
+.pysh-faq-answer {
+    padding: 0 23px 22px 61px;
+}
+
+/* Number */
+
+.pysh-faq-number {
+    font-size: 23px;
+}
+
+/* Plus Icon */
+
+.pysh-faq-icon {
+    margin-left: auto;
+}
+
+/* Mobile */
+
+@media (max-width: 550px) {
+
+    .pysh-faq-list {
+        gap: 10px;
+    }
+
+    .pysh-faq-item {
+        border-radius: 10px;
+    }
+
+    .pysh-faq-item summary {
+        padding: 18px 16px;
+        gap: 11px;
+    }
+
+    .pysh-faq-question {
+        font-size: 14px;
+    }
+
+    .pysh-faq-answer {
+        padding: 0 16px 19px 45px;
+    }
+
+}
