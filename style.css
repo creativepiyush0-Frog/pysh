@@ -1749,3 +1749,22 @@ nav a.cta:hover {
     }
 
 }
+/* FOOTER BRAND NAME — RESPONSIVE FIX */
+
+footer .big {
+    width: 100%;
+    max-width: 100%;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+@media (max-width: 600px) {
+
+    footer .big {
+        font-size: clamp(2rem, 10vw, 3.5rem);
+        line-height: 1;
+        letter-spacing: -0.04em;
+        white-space: nowrap;
+    }
+
+}
