@@ -1000,3 +1000,16 @@ nav a.cta:hover {
 .orv-gallery-slot:hover img {
     transform: scale(1.025);
 }
+/* =====================================
+   ORVENE — ACCESSIBILITY CONTRAST FIX
+===================================== */
+
+/* Section labels */
+.orv-case .orv-eyebrow {
+    color: #8A4B2F;
+}
+
+/* Number indicators */
+.orv-case .orv-card-index {
+    color: #8A4B2F;
+}
