@@ -2170,3 +2170,12 @@ html.hc * {
         scroll-behavior: auto !important;
     }
 }
+/* Homepage — alternating FAQ section background */
+
+.pysh-faq {
+    background: #ECE8DF;
+}
+
+.pysh-faq-item[open] {
+    background: #F5F3EE;
+}
